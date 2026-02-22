@@ -1,0 +1,23 @@
+[
+  {
+    "symptom_description": "no space left on device during docker build or container layer registration",
+    "failure_class": "infra",
+    "tool_id": "buildmedic.scale",
+    "confidence_threshold": 0.85,
+    "remediation_success_rate": 0.92
+  },
+  {
+    "symptom_description": "npm install timeout or network connection failed during dependency installation",
+    "failure_class": "transient",
+    "tool_id": "buildmedic.retry",
+    "confidence_threshold": 0.80,
+    "remediation_success_rate": 0.88
+  },
+  {
+    "symptom_description": "container image incompatible with runtime or version mismatch after deployment",
+    "failure_class": "regression",
+    "tool_id": "buildmedic.rollback",
+    "confidence_threshold": 0.90,
+    "remediation_success_rate": 0.95
+  }
+]

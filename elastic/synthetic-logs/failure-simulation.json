@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-02-22T09:15:23Z",
+    "run_id": "gha-build-7821",
+    "failure_stage": "build",
+    "error_message": "docker build failed: write error: no space left on device",
+    "log_raw": "[2026-02-22T09:15:20Z] Step 3/7: RUN npm ci\n[ERROR] write error: no space left on device\n[ERROR] failed to register layer sha256:a1b2c3",
+    "failure_type": "infra"
+  },
+  {
+    "timestamp": "2026-02-22T11:03:45Z",
+    "run_id": "gl-deploy-3301",
+    "failure_stage": "install",
+    "error_message": "npm ERR! errno ETIMEDOUT: request to https://registry.npmjs.org failed",
+    "log_raw": "[WARN] Retrying npm install (attempt 2/3)\n[ERROR] ETIMEDOUT: registry.npmjs.org\n[ERROR] dependency resolution failed",
+    "failure_type": "transient"
+  }
+]

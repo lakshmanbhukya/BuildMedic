@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "properties": {
+      "symptom_description": {
+        "type": "semantic_text",
+        "inference_id": ".elser-2-elastic"
+      },
+      "failure_class": {
+        "type": "keyword"
+      },
+      "tool_id": {
+        "type": "keyword"
+      },
+      "confidence_threshold": {
+        "type": "float"
+      },
+      "remediation_success_rate": {
+        "type": "float"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "gha-build-7821",
+  "previous_action": "none",
+  "remediation_attempt_count": 1,
+  "status": "remediation_triggered",
+  "timestamp": "2026-02-22T09:16:00Z",
+  "agent_output": {
+    "failure_class": "infra",
+    "tool_id": "buildmedic.scale",
+    "confidence": 0.91,
+    "matched_symptom": "no space left on device during docker build or container layer registration"
+  }
+}

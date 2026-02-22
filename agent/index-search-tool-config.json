@@ -1,0 +1,7 @@
+{
+  "tool_name": "buildmedic_runbook_search",
+  "target_pattern": "buildmedic-runbooks",
+  "row_limit": 5,
+  "description": "Searches CI/CD failure runbooks to match error symptoms with remediation tools. Use this to find the appropriate failure_class and tool_id for any given error message.",
+  "custom_instructions": "Always search using the 'symptom_description' field. Return the top matching runbooks with their failure_class, tool_id, and confidence_threshold. Prioritize matches with high semantic similarity."
+}

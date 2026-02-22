@@ -1,0 +1,25 @@
+{
+  "mappings": {
+    "properties": {
+      "timestamp": {
+        "type": "date"
+      },
+      "run_id": {
+        "type": "keyword"
+      },
+      "failure_stage": {
+        "type": "keyword"
+      },
+      "error_message": {
+        "type": "semantic_text",
+        "inference_id": ".elser-2-elastic"
+      },
+      "log_raw": {
+        "type": "text"
+      },
+      "failure_type": {
+        "type": "keyword"
+      }
+    }
+  }
+}

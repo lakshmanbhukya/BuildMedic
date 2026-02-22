@@ -1,0 +1,24 @@
+{
+  "mappings": {
+    "properties": {
+      "run_id": {
+        "type": "keyword"
+      },
+      "previous_action": {
+        "type": "keyword"
+      },
+      "remediation_attempt_count": {
+        "type": "integer"
+      },
+      "status": {
+        "type": "keyword"
+      },
+      "timestamp": {
+        "type": "date"
+      },
+      "agent_output": {
+        "type": "object"
+      }
+    }
+  }
+}
